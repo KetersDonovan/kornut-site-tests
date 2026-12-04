@@ -139,11 +139,21 @@ test.describe('quality', () => {
     await expect(page.locator('#year')).toHaveText(String(new Date().getFullYear()));
   });
 
+  test('footer shows the company details Belgian law requires', async ({ page }) => {
+    await openHome(page);
+    const footer = page.locator('footer');
+    await expect(footer).toContainText('Kornut CommV');
+    await expect(footer).toContainText('VAT BE 1001.489.861');
+    await expect(footer).toContainText('RPR Gent');
+    await expect(footer.locator('address')).toContainText('8400 Oostende');
+  });
+
   test('link previews and search data are set', async ({ page }) => {
     await openHome(page);
     await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', /Kornut/);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://kornut.be/');
     const data = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent() ?? '{}');
     expect(data['@type']).toBe('ProfessionalService');
+    expect(data.vatID).toBe('BE1001489861');
   });
 });

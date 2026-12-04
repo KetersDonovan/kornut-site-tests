@@ -7,7 +7,7 @@ Every morning a GitHub Actions run opens the live site in a real browser and che
 - **Homepage**: it loads, has no JavaScript errors, and every menu link leads somewhere real.
 - **Interactive parts**: the logo flips, the release health check ends in a pre-filled email, and the bug hunt can be won with the keyboard alone.
 - **Contact**: email, LinkedIn and the CV download work, and the CV is a real PDF.
-- **Quality**: no serious accessibility problems (axe, WCAG 2.2 AA), a skip link for keyboard users, a phone layout without sideways scrolling, dark mode, no third-party fonts or trackers, and a page under 1 MB.
+- **Quality**: the company details Belgian law requires are in the footer, no serious accessibility problems (axe, WCAG 2.2 AA), a skip link for keyboard users, a phone layout without sideways scrolling, dark mode, no third-party fonts or trackers, and a page under 1 MB.
 - **Hosting**: HTTP and www redirect to `https://kornut.be`, HSTS is on, the certificate has at least 14 days left, and unknown pages return a real 404.
 - **Email**: the MX, SPF and DMARC records are still in place.
 
