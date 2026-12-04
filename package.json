@@ -1,0 +1,13 @@
+{
+  "name": "kornut-site-tests",
+  "private": true,
+  "description": "Playwright tests that check kornut.be every day.",
+  "scripts": {
+    "test": "playwright test",
+    "status": "node scripts/make-status.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@playwright/test": "1.65.1"
+  }
+}
