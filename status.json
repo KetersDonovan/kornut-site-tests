@@ -1,0 +1,136 @@
+{
+  "passed": 25,
+  "failed": 0,
+  "skipped": 0,
+  "total": 25,
+  "durationMs": 9345,
+  "finishedAt": "2026-12-11T21:38:53.410Z",
+  "runUrl": "https://github.com/KetersDonovan/kornut-site-tests/actions/runs/48881194781",
+  "tests": [
+    {
+      "title": "hosting › http:// redirects to https://",
+      "status": "passed",
+      "durationMs": 454
+    },
+    {
+      "title": "hosting › www.kornut.be redirects to kornut.be",
+      "status": "passed",
+      "durationMs": 444
+    },
+    {
+      "title": "hosting › browsers are told to always use HTTPS (HSTS)",
+      "status": "passed",
+      "durationMs": 579
+    },
+    {
+      "title": "hosting › the HTTPS certificate is valid for at least 14 more days",
+      "status": "passed",
+      "durationMs": 228
+    },
+    {
+      "title": "hosting › unknown pages get the 404 page with a real 404 status",
+      "status": "passed",
+      "durationMs": 507
+    },
+    {
+      "title": "email › mail for kornut.be still goes to the mail provider (MX)",
+      "status": "passed",
+      "durationMs": 899
+    },
+    {
+      "title": "email › SPF and DMARC records protect the domain against spoofing",
+      "status": "passed",
+      "durationMs": 585
+    },
+    {
+      "title": "homepage › loads and tells visitors what I do",
+      "status": "passed",
+      "durationMs": 681
+    },
+    {
+      "title": "homepage › has no JavaScript errors",
+      "status": "passed",
+      "durationMs": 1031
+    },
+    {
+      "title": "homepage › every menu and in-page link leads to a section that exists",
+      "status": "passed",
+      "durationMs": 487
+    },
+    {
+      "title": "homepage › the logo flips to show the other side",
+      "status": "passed",
+      "durationMs": 604
+    },
+    {
+      "title": "homepage › \"Let’s work together\" takes visitors to the ways to work together",
+      "status": "passed",
+      "durationMs": 638
+    },
+    {
+      "title": "interactive parts › the release health check ends in a report and a pre-filled email",
+      "status": "passed",
+      "durationMs": 856
+    },
+    {
+      "title": "interactive parts › the bug hunt can be won with the keyboard alone",
+      "status": "passed",
+      "durationMs": 926
+    },
+    {
+      "title": "contact › email, LinkedIn and CV links are correct",
+      "status": "passed",
+      "durationMs": 674
+    },
+    {
+      "title": "contact › the CV downloads as a real PDF",
+      "status": "passed",
+      "durationMs": 246
+    },
+    {
+      "title": "quality › has no serious accessibility problems (axe, WCAG 2.2 AA)",
+      "status": "passed",
+      "durationMs": 2089
+    },
+    {
+      "title": "quality › a keyboard user can skip straight to the content",
+      "status": "passed",
+      "durationMs": 492
+    },
+    {
+      "title": "quality › fits a phone screen without sideways scrolling",
+      "status": "passed",
+      "durationMs": 371
+    },
+    {
+      "title": "quality › supports dark mode",
+      "status": "passed",
+      "durationMs": 444
+    },
+    {
+      "title": "quality › loads no fonts or trackers from third parties",
+      "status": "passed",
+      "durationMs": 779
+    },
+    {
+      "title": "quality › the whole page stays under 1 MB",
+      "status": "passed",
+      "durationMs": 764
+    },
+    {
+      "title": "quality › footer shows the current year",
+      "status": "passed",
+      "durationMs": 336
+    },
+    {
+      "title": "quality › footer shows the company details Belgian law requires",
+      "status": "passed",
+      "durationMs": 626
+    },
+    {
+      "title": "quality › link previews and search data are set",
+      "status": "passed",
+      "durationMs": 441
+    }
+  ]
+}
